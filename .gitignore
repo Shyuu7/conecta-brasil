@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+#IDE
+.vscode
+
+.pytest_cache
+
+# Dados de entrada e saída gerados dinamicamente
+dados/*
+!dados/.gitkeep
+
+# Resultados de testes dinâmicos
+tests/resultados_experimento_*.txt

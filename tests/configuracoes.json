@@ -1,0 +1,26 @@
+[
+    {
+        "nome": "A",
+        "arquivo": "dados/rede_A.txt",
+        "descricao": "Pequena Rede (100 nós)",
+        "esperado_conectado": true
+    },
+    {
+        "nome": "B",
+        "arquivo": "dados/rede_B.txt",
+        "descricao": "Rede Regional (5.000 nós)",
+        "esperado_conectado": true
+    },
+    {
+        "nome": "C",
+        "arquivo": "dados/rede_C.txt",
+        "descricao": "Rede Nacional (50.000 nós)",
+        "esperado_conectado": true
+    },
+    {
+        "nome": "D",
+        "arquivo": "dados/rede_D_Desconectada.txt",
+        "descricao": "Rede Inviável",
+        "esperado_conectado": false
+    }
+]
