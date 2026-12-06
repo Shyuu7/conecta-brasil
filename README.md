@@ -166,6 +166,14 @@ uv run pytest tests/test_experimento.py -s
 
 O teste medirá o uso de memória com `tracemalloc`, o tempo de processamento de cada cenário e gerará uma tabela comparativa em `tests/resultados_experimento_TIMESTAMP.txt`.
 
+Exemplo:
+| Cenário | Situação | Nós | Conexões Lidas | Selecionadas | Descartadas | Custo Total | Tempo (s) | Memória (MB) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| A | CONECTADA | 100 | 500 | 99 | 401 | 12715 | 0.0041 | 0.23 |
+| B | CONECTADA | 5000 | 25000 | 4999 | 20001 | 601009 | 0.1948 | 5.04 |
+| C | CONECTADA | 50000 | 250000 | 49999 | 200001 | 5994166 | 2.1050 | 50.37 |
+| D | INVIÁVEL | 10 | 4 | 4 | 0 | N/A | 0.0234 | 0.09 |
+
 ## Arquivos gerados
 
 Todos os artefatos são gerados com um timestamp para não sobrescrever execuções anteriores:
